@@ -1,0 +1,2 @@
+cloud computing manages the Virtual Machines and provides the diffrent services such as IAAS,PAAS,SAAS
+cloud is used to manage all the data over the organization
